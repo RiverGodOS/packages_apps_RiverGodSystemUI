@@ -1,0 +1,15 @@
+android_app {
+    name: "RiverGodSystemUI",
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    sdk_version: "current",
+    certificate: "platform",
+    privileged: true,
+    product_specific: true,
+    overrides: ["SystemUI"],
+    static_libs: [
+        "androidx.core_core",
+        "androidx.dynamicanimation_dynamicanimation",
+    ],
+}
